@@ -8,10 +8,10 @@
 Summary:	Small C library to run an HTTP server
 Name:		libmicrohttpd
 Version:	1.0.11
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		System/Libraries
-Url:		https://gnunet.org/libmicrohttpd/
+Url:		https://www.gnu.org/software/libmicrohttpd/
 Source0:	http://ftp.gnu.org/gnu/libmicrohttpd/%{name}-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
